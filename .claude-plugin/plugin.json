@@ -1,0 +1,10 @@
+{
+  "name": "review",
+  "version": "0.1.0",
+  "description": "Extensible AI code review: SOLID, architecture, security and requirements reviewers run in parallel next to your project's own reviewers, every finding is verified against the code, and you get one merged report.",
+  "author": { "name": "Ondřej Krajčík", "url": "https://github.com/krajcikondra" },
+  "homepage": "https://github.com/krajcikondra/sdlc-review",
+  "repository": "https://github.com/krajcikondra/sdlc-review",
+  "license": "MIT",
+  "keywords": ["code-review", "review", "solid", "architecture", "security", "pull-request", "agents"]
+}

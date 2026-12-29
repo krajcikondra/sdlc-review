@@ -1,0 +1,6 @@
+#!/usr/bin/env node
+// review-report launcher: the plugin puts bin/ on PATH.
+import("../lib/report.mjs").then(async ({ main }) => {
+  const { runMain } = await import("../lib/common.mjs");
+  await runMain(main, process.argv.slice(2));
+});

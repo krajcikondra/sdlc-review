@@ -1,0 +1,11 @@
+{
+  "name": "krajcik-sdlc-review",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Extensible AI code review for Claude Code: built-in SOLID, architecture, security and requirements reviewers plus your own (no runtime dependencies).",
+  "type": "module",
+  "bin": { "review-prepare": "bin/review-prepare", "review-report": "bin/review-report" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "license": "MIT"
+}
